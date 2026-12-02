@@ -3,7 +3,8 @@
 1. **Current alert** — A leader with two active KPI alerts gets at most five
    sorted alerts from `kpiAlerts_listMine`, selects one, and reads
    `kpiAlerts_getContext`. The Skill asks no more than three questions and
-   proposes one Initiative with leader and seven-day check-in defaults.
+   proposes one Initiative with the leader as owner and the default check-in
+   (no proposed number of days).
 2. **Exact approval** — A confirmed proposal is passed once to
    `kpiAlerts_createInitiative` with the current Signal ID. A changed owner,
    description, risk or interval requires a new approval. Successful output

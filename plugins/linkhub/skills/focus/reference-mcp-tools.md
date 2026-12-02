@@ -44,7 +44,7 @@ panchina con la data di oggi: possibili promozioni, mai iniziative in focus.
 | Tool | Input | Effetto |
 | --- | --- | --- |
 | `focus_update` | `add?: initiativeId[]`, `remove?: initiativeId[]` | Mette e toglie iniziative dal focus di chi chiama e restituisce lo stesso formato di `focus_get`. Accetta solo iniziative aperte assegnate all'utente. Oltre 3 non blocca: valorizza `warning`. Le scelte dei giorni precedenti non contano più: si può rimettere oggi un'iniziativa di ieri. |
-| `bench_promote` | `benchItemId`, `keyResultId`, `checkInDays`, `riskId?` o `riskDescription?`, `teamId?`, `description?`, `assigneeId?`, `priority?`, `externalUrl?` | Trasforma un elemento della panchina in un'iniziativa vera sul KR scelto. Senza `riskId` crea un rischio nuovo sul KR: passa in `riskDescription` il testo confermato dall'utente (senza, usa titolo e nota). `riskCreated` lo conferma. Dopo si può metterla in focus. |
+| `bench_promote` | `benchItemId`, `keyResultId`, `checkInDays?`, `riskId?` o `riskDescription?`, `teamId?`, `description?`, `assigneeId?`, `priority?`, `externalUrl?` | Trasforma un elemento della panchina in un'iniziativa vera sul KR scelto. Senza `riskId` crea un rischio nuovo sul KR: passa in `riskDescription` il testo confermato dall'utente (senza, usa titolo e nota). `riskCreated` lo conferma. Senza `checkInDays` il check-in segue i punti di impatto. Dopo si può metterla in focus. |
 
 ## Calendario (connettore dell'utente, facoltativo)
 

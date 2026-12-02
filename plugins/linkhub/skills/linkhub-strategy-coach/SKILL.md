@@ -25,7 +25,7 @@ Rispondi nella lingua dell'utente / Reply in the user's language. Non esegui azi
 2. **Strategia misurabile o in via di misurabilità** — ogni KR è misurabile oggi **oppure** è una metrica di **% completamento del setup di misurazione** (con rischio e iniziativa dedicati).
 3. **Da 1 a 3 KR per Objective** — parti da 1 KR e aggiungine un secondo o un terzo solo se misurano dimensioni distinte e necessarie dell'outcome. Meno KR sono meglio quando bastano a dimostrare il risultato.
 4. **Non inventare numeri** — forecast/target solo se l'utente li fornisce o li conferma; mai actual inventati.
-5. **Iniziative mensili** — ogni iniziativa deve poter essere **portata a termine entro ~30 giorni** (`checkInDays` ≤ 30, scope realistico).
+5. **Iniziative mensili** — ogni iniziativa deve poter essere **portata a termine entro ~30 giorni** (scope realistico; il check-in lo calcola LinkHub dai punti di impatto).
 6. **MCP efficiente** — snapshot in batch all'inizio; scrivi in sequenza Objective → KR → Rischi → Iniziative per ogni blocco strategico.
 7. **Indicatori prima dei KR** — cerca con `indicators_search` (manuali e automatici), risolvi link/slug con `indicators_resolve`, oppure crea l'indicatore con `indicators_create` dopo conferma dei campi. Verifica simbolo e `isReverse` (se valori piu bassi sono migliori) prima di `keyResults_create`.
 8. **Note append-only** — le Note iniziativa si aggiornano solo via `initiatives_checkIn` / `initiatives_finish` (mai `initiatives_update` sulle Note).
@@ -258,7 +258,7 @@ initiatives_create {
   riskId,
   description,       // verbo all'infinito
   assigneeId,
-  checkInDays: 30,   // max consigliato per coach strategico
+  checkInDays?,      // ometti: LinkHub usa i punti di impatto (3-30 giorni)
   priority?,
   assignmentCommentText?,
   assignmentCommentReceiverId?

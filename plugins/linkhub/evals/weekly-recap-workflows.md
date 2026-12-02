@@ -12,7 +12,8 @@
    dice in una frase e propone l'ultima pronta.
 3. **Promuovere** — Un elemento da promuovere è collegato a un KR. Il coach legge
    la panchina per i dati completi, propone team, rischio attivo letto per quel
-   KR, assegnatario e check-in ogni 7 giorni, attende il sì e crea l'iniziativa.
+   KR e assegnatario, senza proporre giorni di check-in (li calcola LinkHub dai
+   punti di impatto), attende il sì e crea l'iniziativa.
    Dichiara la creazione solo dopo il risultato verificato.
 4. **Eliminare** — Un elemento fermo da 30 giorni senza KR: il coach nomina
    l'elemento, attende un sì esplicito ed elimina solo quello.

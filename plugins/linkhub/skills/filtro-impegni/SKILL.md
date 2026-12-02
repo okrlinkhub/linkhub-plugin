@@ -72,8 +72,9 @@ duplicarlo.
 ## Passo 3a — C'è un KR collegato
 
 Proponi: «Lo traccio come iniziativa sul KR *…* del team *…*, rischio *…*,
-assegnata a te, check-in ogni 7 giorni?». Su sì: `initiatives_create` con
-`teamId`, `description`, `assigneeId` (l'utente), `riskId`, `checkInDays`.
+assegnata a te?». Su sì: `initiatives_create` con `teamId`, `description`,
+`assigneeId` (l'utente) e `riskId`, senza `checkInDays`: LinkHub calcola il check-in dai punti di impatto (peso del KR × priorità del rischio × priorità dell'iniziativa). Passalo
+solo se l'utente sceglie una cadenza.
 Riporta l'iniziativa creata.
 
 Poi leggi `focus_get` (senza `userId`): se `count` è minore di `softLimit`,

@@ -118,7 +118,6 @@ al catalogo corrente quando l'admin apre le impostazioni MCP.
   "riskId": "...",
   "description": "Configurare export giornaliero SLA da Zendesk verso foglio condiviso",
   "assigneeId": "...",
-  "checkInDays": 30,
   "priority": "high"
 }
 ```

@@ -59,7 +59,8 @@ successful writes from chat history.
    link is invalid, stop the proposal and direct the user to Strategy Coach.
 3. Ask no more than three questions in total to establish likely cause,
    mitigation and owner. Treat the cause as a hypothesis unless evidence proves
-   it. Default the owner to the team's leader and the check-in to seven days.
+   it. Default the owner to the team's leader. Omit `checkInDays` so LinkHub applies
+   the default check-in; pass it only when the user chooses a cadence.
    For a different owner, call `teams_listMembers` for exactly the selected
    team and choose only a returned valid assignee; never invent a user ID.
    Do not create or modify risks, indicators, thresholds or KR values.

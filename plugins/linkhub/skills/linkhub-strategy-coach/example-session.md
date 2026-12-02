@@ -118,7 +118,7 @@ Confermi rischi e iniziative?
 
 **Utente:** Io, con input da Marco (fuori team).
 
-*(teams_listMembers → initiatives_create assignee=utente, checkInDays=30, assignmentCommentReceiverId=Marco)*
+*(teams_listMembers → initiatives_create assignee=utente, assignmentCommentReceiverId=Marco)*
 
 ---
 

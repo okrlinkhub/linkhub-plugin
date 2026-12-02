@@ -28,7 +28,7 @@ Le sessioni del Coach LinkHub non lo ricevono, perché hanno già la loro skill.
 
 | Tool | Input | Effetto |
 | --- | --- | --- |
-| `initiatives_create` | `teamId`, `description`, `assigneeId`, `checkInDays`, `riskId`, `priority?`, `externalUrl?` | Crea l'iniziativa collegata al rischio attivo del KR. `riskId` è obbligatorio; `assigneeId` deve essere un membro attivo del team (l'utente stesso). |
+| `initiatives_create` | `teamId`, `description`, `assigneeId`, `riskId`, `checkInDays?`, `priority?`, `externalUrl?` | Crea l'iniziativa collegata al rischio attivo del KR. Senza `checkInDays` il check-in segue i punti di impatto. `riskId` è obbligatorio; `assigneeId` deve essere un membro attivo del team (l'utente stesso). |
 | `bench_add` | `title`, `note?`, `dateIso?`, `keyResultId?`, `teamId?`, `status?`, `declinedReason?`, `declinedOnIso?` | Aggiunge alla panchina privata. Per un no: `status: "DECLINED"` con `declinedReason` (`declinedOnIso` predefinito oggi). Senza `status` è un promemoria aperto. |
 | `focus_update` | `add?`, `remove?` | Mette l'iniziativa appena creata nel focus, se l'utente lo vuole. Oltre 3 restituisce `warning`. |
 

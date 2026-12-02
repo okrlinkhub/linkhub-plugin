@@ -27,8 +27,9 @@ personale dell'utente: gli agenti operativi vengono rifiutati.
 ## Modifiche (sempre dopo un sì sulla proposta esatta)
 
 - `bench_promote { benchItemId, keyResultId, riskId?, riskDescription?,
-  checkInDays, teamId?, description?, assigneeId?, priority?, externalUrl? }` —
-  KR obbligatorio, team del KR. Senza `riskId` crea un rischio nuovo sul KR:
+  checkInDays?, teamId?, description?, assigneeId?, priority?, externalUrl? }` —
+  KR obbligatorio, team del KR. Senza `checkInDays` il check-in segue i punti
+  di impatto (3, 5, 7, 14 o 30 giorni). Senza `riskId` crea un rischio nuovo sul KR:
   passa in `riskDescription` il testo esatto confermato (senza, usa titolo e
   nota dell'elemento); mai entrambi. Crea
   l'iniziativa come `initiatives_create`, segna l'elemento come promosso e

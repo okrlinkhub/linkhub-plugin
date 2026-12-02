@@ -126,12 +126,12 @@ propone LinkHub:
   `riskDescription` il testo esatto confermato. Solo se l'utente
   lo chiede, leggi i rischi del KR con `risks_byKeyResult` e usa quello che
   sceglie, senza scegliere per somiglianza del testo;
-- check-in: proponi 7 giorni.
+- check-in: non proporre giorni: LinkHub calcola il check-in dai punti di impatto (peso del KR × priorità del rischio × priorità dell'iniziativa); passa `checkInDays` solo se l'utente sceglie una cadenza.
 
 Proponi in una frase: titolo dell'iniziativa, KR, rischio (nuovo con il testo,
-oppure quello esistente scelto), assegnatario (tu) e check-in ogni N giorni,
-poi attendi il sì. Applica con `bench_promote { benchItemId, keyResultId,
-riskDescription? | riskId?, checkInDays, description? }`. Dopo il risultato
+oppure quello esistente scelto), assegnatario (tu) e, solo se scelta
+dall'utente, la cadenza di check-in; poi attendi il sì. Applica con `bench_promote { benchItemId, keyResultId,
+riskDescription? | riskId?, checkInDays?, description? }`. Dopo il risultato
 verificato ricorda che la nuova iniziativa non entra nel focus da sola: domani,
 con la skill `focus`, l'utente sceglie se è una delle 3 giuste.
 

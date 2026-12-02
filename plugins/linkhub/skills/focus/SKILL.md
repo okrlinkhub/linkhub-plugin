@@ -92,7 +92,8 @@ restare a 3 e proponi quale togliere.
 Per promuovere un elemento della panchina: leggi prima l'elemento completo con
 `bench_list` (`benchToday` non ha la nota; se non lo trovi, chiedi all'utente il
 testo del rischio). Scegli con l'utente il KR
-(`keyResults_byTeam`) e la frequenza di check-in (7 giorni); il rischio è nuovo,
+(`keyResults_byTeam`); non proporre giorni di check-in: LinkHub li calcola dai
+punti di impatto, passa `checkInDays` solo se l'utente sceglie una cadenza. Il rischio è nuovo,
 con il testo da titolo e nota dell'elemento che l'utente può correggere (passa
 sempre in `riskDescription` il testo esatto confermato), oppure
 un rischio esistente del KR se lo chiede (`risks_byKeyResult`). Conferma,
